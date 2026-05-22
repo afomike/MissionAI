@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mission AI Assistant | Chat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="static/css/style.css" />
+</head>
+<body>
+  <div class="page-shell chat-shell">
+    <header class="topbar topbar-chat">
+      <div class="brand-wrap">
+        <div class="brand-mark">M</div>
+        <div>
+          <span class="brand-name">Mission AI</span>
+          <small class="brand-tag">Assistant workspace</small>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="#upload">Upload</a>
+        <a href="#history">History</a>
+      </nav>
+    </header>
+
+    <main class="chat-layout">
+      <aside class="chat-sidebar glass-card">
+        <div class="sidebar-top">
+          <h2>Mission rooms</h2>
+          <button class="button button-secondary">+ New chat</button>
+        </div>
+        <div class="sidebar-item active">
+          <div>
+            <p>Operation Atlas</p>
+            <span>Latest mission summary</span>
+          </div>
+        </div>
+        <div class="sidebar-item">
+          <div>
+            <p>Intel Brief</p>
+            <span>Upload & review docs</span>
+          </div>
+        </div>
+        <div class="sidebar-item">
+          <div>
+            <p>Action Plan</p>
+            <span>Task & decision support</span>
+          </div>
+        </div>
+      </aside>
+
+      <section class="chat-panel glass-card">
+        <div class="chat-header">
+          <div>
+            <p class="eyebrow">Mission assistant</p>
+            <h1>Operation Atlas</h1>
+          </div>
+          <button class="button button-tertiary">Upload document</button>
+        </div>
+
+        <div class="chat-status-card">
+          <div class="status-dot online"></div>
+          <div>
+            <p>AI thinking...</p>
+            <span>RAG-based context retrieval engaged</span>
+          </div>
+        </div>
+
+        <div class="message-stream" id="messageStream">
+          <div class="message-row message-agent">
+            <div class="message-bubble">
+              <p>Welcome to Mission AI. Share your brief or ask for a mission update.</p>
+              <span class="message-meta">Assistant • now</span>
+            </div>
+          </div>
+          <div class="message-row message-user">
+            <div class="message-bubble">
+              <p>Upload my intel dossier and summarize the key risks.</p>
+              <span class="message-meta">You • 1 min ago</span>
+            </div>
+          </div>
+          <div class="message-row message-agent typing" id="aiTyping">
+            <div class="message-bubble bubble-loading">
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+
+        <form class="chat-input-form" id="chatForm">
+          <div class="upload-action" id="uploadButton">
+            <span>Upload doc</span>
+          </div>
+          <textarea id="chatInput" placeholder="Type your mission question..." rows="1"></textarea>
+          <button type="submit" class="button button-primary">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer-bar footer-chat">
+      <p>Mission AI Assistant • Powered by mission intelligence and modern conversational design.</p>
+    </footer>
+  </div>
+  <script src="static/js/chat.js"></script>
+</body>
+</html>
